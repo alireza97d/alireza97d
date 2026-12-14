@@ -118,7 +118,7 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 
 ---
 
-## 🚀 Selected Projects
+## 💼 Professional Experience & Projects
 
 ### 🐾 Linkopet
 
@@ -145,10 +145,6 @@ A digital platform focused on real estate services and property-related operatio
 - Real estate-focused digital experience.
 - Property-related services and workflows.
 - Modern interface for presenting real estate solutions.
-
----
-
-## 💼 Professional Experience
 
 ### HormozTeb
 **Digital Healthcare**
