@@ -176,20 +176,15 @@ Contributed to digital health services and online medical platforms, focusing on
     height="165"
     alt="Most Used Languages"
   />
-</p>
-
 <!--
-<p align="center">
   <img
     src="https://streak-stats.demolab.com?user=alireza97d&theme=transparent&hide_border=true"
     alt="GitHub Contribution Streak"
   />
-</p>
 -->
-
-<p align="center">
   <img
     src="https://streak-stats.demolab.com?user=alireza97d&theme=transparent&hide_border=true&hide_current_streak=true"
+    height="165"
     alt="GitHub Contribution Streak"
   />
 </p>
