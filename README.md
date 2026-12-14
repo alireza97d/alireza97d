@@ -83,7 +83,6 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 <p>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white" />
-  <img src="https://img.shields.io/badge/next--intl-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" />
   <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" />
   <img src="https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white" />
@@ -91,6 +90,13 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
   <img src="https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS_Modules-000000?style=flat-square" />
+</p>
+
+### Internationalization & Localization
+
+<p>
+  <img src="https://img.shields.io/badge/next--intl-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/i18next-26A69A?style=flat-square&logo=i18next&logoColor=white" />
 </p>
 
 ### Development Tools & Workflow
