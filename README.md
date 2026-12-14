@@ -164,11 +164,13 @@ Contributed to digital health services and online medical platforms, focusing on
 ## 📊 GitHub Statistics
 
 <p align="center">
+<!--
   <img
     src="https://github-readme-stats.vercel.app/api?username=alireza97d&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
     height="165"
     alt="Alireza's GitHub Statistics"
   />
+-->
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=alireza97d&layout=compact&hide_border=true&theme=transparent"
     height="165"
@@ -176,9 +178,18 @@ Contributed to digital health services and online medical platforms, focusing on
   />
 </p>
 
+<!--
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=alireza97d&theme=transparent&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+-->
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=alireza97d&theme=transparent&hide_border=true&hide_current_streak=true"
     alt="GitHub Contribution Streak"
   />
 </p>
