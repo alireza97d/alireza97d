@@ -48,12 +48,13 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
+  <img src="https://skillicons.dev/icons?i=python,bash" />
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass,redux,vite" />
 </p>
 
 ### State Management & Data Fetching
@@ -61,7 +62,10 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 <p>
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/React_Context-149ECA?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/SWR-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" />
 </p>
 
 ### Forms & Validation
@@ -69,6 +73,9 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 <p>
   <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
   <img src="https://img.shields.io/badge/Zod-3068B7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Yup-593D88?style=flat-square" />
+  <img src="https://img.shields.io/badge/Formik-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Valibot-5B5BD6?style=flat-square" />
 </p>
 
 ### UI Libraries & Styling
@@ -77,12 +84,19 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white" />
   <img src="https://img.shields.io/badge/next--intl-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS_Modules-000000?style=flat-square" />
 </p>
 
 ### Development Tools & Workflow
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,pnpm,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,pnpm,figma,docker,postman,webpack,vite,eslint,prettier" />
 </p>
 
 ### Additional Technologies & Ecosystem
@@ -139,11 +153,6 @@ Worked in a digital healthcare environment, contributing to web-based healthcare
 **Digital Health & Online Medical Services**
 
 Contributed to digital health services and online medical platforms, focusing on frontend development and application interfaces.
-
-### LinkaLearn
-**Professional Experience**
-
-Gained professional experience working on digital products and frontend development within a collaborative environment.
 
 ---
 
