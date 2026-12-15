@@ -50,7 +50,7 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 ### Core Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs" />
   <img src="https://skillicons.dev/icons?i=python,bash" />
 </p>
 
