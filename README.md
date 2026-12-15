@@ -189,6 +189,14 @@ Worked in a digital healthcare environment, contributing to web-based healthcare
 
 ## 📊 GitHub Statistics
 
+<!--
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=alireza97d&color=6366f1&style=flat-square&label=Profile+Views"
+    alt="Profile Views"
+  />
+</p>
+-->
 <p align="center">
 <!--
   <img
