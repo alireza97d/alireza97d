@@ -252,11 +252,6 @@ I'm always interested in connecting with developers, exchanging ideas, and explo
   </a>
 </p>
 
-<p align="center">
-  <sub>Designed with simplicity. Built with purpose. Focused on meaningful engineering.</sub>
-</p>
-
-
 <!--
 **alireza97d/alireza97d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
