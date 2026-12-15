@@ -127,13 +127,14 @@ I enjoy transforming complex requirements into simple, scalable, and reliable us
 
 **Pet Services Platform**
 
-🔗 [Visit Website](https://linkopet.com)
+🔗 [Main Website](https://linkopet.com) · [Admin Panel](https://admin.linkopet.com)
 
-A platform designed to connect pet owners with pet service providers and businesses.
+A platform built around the pet community, connecting pet owners, enthusiasts, and related service providers.
 
-- Digital platform for pet-related services.
-- Connecting customers with service providers.
-- User-focused interface and service discovery experience.
+- Discovering and listing pet-related services and businesses.
+- Pet community, specialized content, lost-pet listings, and pet adoption listings.
+- Administrative dashboard and platform management.
+- User interfaces and service-related workflows.
 
 ---
 
@@ -141,7 +142,7 @@ A platform designed to connect pet owners with pet service providers and busines
 
 **Real Estate Platform**
 
-🔗 [Visit Website](https://kotook.ae)
+🔗 [Main Website](https://kotook.ae)
 
 A digital platform focused on real estate services and property-related operations.
 
@@ -149,15 +150,40 @@ A digital platform focused on real estate services and property-related operatio
 - Property-related services and workflows.
 - Modern interface for presenting real estate solutions.
 
+**Kotook CRM – Agent Workspace**
+
+🔗 [Kotook CRM](https://kotookcrm.com)
+
+A dedicated workspace designed for real estate agents, providing tools to organize daily activities, plan their work, and manage professional workflows.
+
+**Kotook CRM – Admin Dashboard**
+
+🔗 [Admin Dashboard](https://admin.kotookcrm.com)
+
+An administrative platform for managing real estate agents and overseeing CRM operations.
+
+---
+
+### 🏥 Basina
+
+**Digital Health & Online Medical Services**
+
+🔗 [Main Website](https://basina.app) · [Clinic Management Panel](https://panel.basina.app)
+
+A digital healthcare platform connecting patients with healthcare professionals through online medical services and digital health solutions.
+
+- Online doctor discovery and appointment booking.
+- Online medical consultations.
+- AI-powered medical services and lab result interpretation.
+- Clinic management panel and administrative workflows.
+
+---
+
 ### HormozTeb
+
 **Digital Healthcare**
 
 Worked in a digital healthcare environment, contributing to web-based healthcare products and user-facing digital experiences.
-
-### Basina
-**Digital Health & Online Medical Services**
-
-Contributed to digital health services and online medical platforms, focusing on frontend development and application interfaces.
 
 ---
 
